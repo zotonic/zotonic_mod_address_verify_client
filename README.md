@@ -4,9 +4,13 @@ Install under `apps_user` and enable `mod_address_verify_client` on each
 calling website. Open **System → Address verification service** at
 `/admin/address-verification-service` with `use.mod_admin_config`.
 
-Create a dedicated user on the [addressverify](https://github.com/zotonic/addressverify)
-website. Save its hostname
-(optionally with port) and OAuth2 key here. Test the saved connection and
+The [addressverify](https://github.com/zotonic/addressverify) site uses
+[`zotonic_mod_address_verify`](https://github.com/zotonic/zotonic_mod_address_verify)
+to manage the ZIP+4 dataset and check addresses.
+
+Create a dedicated user on the verification site for each calling website.
+In the client settings, save the verification site’s hostname (optionally
+with port) and the user’s OAuth2 key. Test the saved connection and
 enable US address checks when it reports an active dataset. Testing sends
 no address. The result remains visible for five minutes. Leave the key
 empty to retain it for the same host. Changing hosts requires a new key.
