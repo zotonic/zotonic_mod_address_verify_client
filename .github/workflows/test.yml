@@ -1,0 +1,41 @@
+name: Address verification tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: zotonic_mod_address_verify_client on OTP 28
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    container:
+      image: erlang:28.5
+    defaults:
+      run:
+        working-directory: zotonic-master
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: zotonic/zotonic
+          ref: master
+          path: zotonic-master
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          path: zotonic-master/apps_user/zotonic_mod_address_verify_client
+          persist-credentials: false
+      - run: apt-get update && apt-get install -y --no-install-recommends libseccomp-dev
+      - run: make
+      - name: Run unit tests
+        run: |
+          export ERL_LIBS="$PWD/_build/default/lib"
+          mkdir -p /tmp/address-tests
+          erlc +debug_info -o /tmp/address-tests apps_user/zotonic_mod_address_verify_client/test/*_tests.erl
+          erl -noshell -pa /tmp/address-tests -eval 'case eunit:test({dir,"/tmp/address-tests"},[verbose]) of ok -> halt(); _ -> halt(1) end.'

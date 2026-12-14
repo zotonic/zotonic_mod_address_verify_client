@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mod_address_verify_client 0.1\n"
+"PO-Revision-Date: 2026-12-14 11:10+0100\n"
+"Last-Translator: Zotonic\n"
+"Language-Team: es\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:32
+msgid ""
+"Access denied. Check the key and user permissions."
+msgstr "Acceso denegado. Comprueba la clave y los permisos del usuario."
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:2
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:6
+#: zotonic_mod_address_verify_client/src/mod_address_verify_client.erl:34
+msgid ""
+"Address verification service"
+msgstr "Servicio de verificación de direcciones"
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:31
+msgid ""
+"Connected, but no dataset is active."
+msgstr "Conexión establecida, pero no hay datos activos."
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:30
+msgid ""
+"Connected. An active dataset is available."
+msgstr "Conexión establecida. Hay un conjunto de datos activo."
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:33
+msgid ""
+"Connection failed. Check the hostname, certificate and server."
+msgstr "No se pudo conectar. Comprueba el nombre del servidor, el certificado y el servidor."
+
+#: zotonic_mod_address_verify_client/src/mod_address_verify_client.erl:47
+msgid ""
+"Could not save this connection."
+msgstr "No se pudo guardar la conexión."
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:8
+msgid ""
+"Create a user for this website on the address verification server. Copy "
+"its hostname and OAuth2 key here."
+msgstr "Crea un usuario para este sitio web en el servidor de verificación de direcciones. Copia aquí el nombre del servidor y la clave OAuth2."
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:13
+msgid ""
+"Enable US address checks"
+msgstr "Activar la verificación de direcciones de Estados Unidos"
+
+#: zotonic_mod_address_verify_client/src/mod_address_verify_client.erl:44
+msgid ""
+"Enter a hostname without a protocol or path."
+msgstr "Introduce el nombre del servidor sin protocolo ni ruta."
+
+#: zotonic_mod_address_verify_client/src/mod_address_verify_client.erl:46
+msgid ""
+"Enter the OAuth2 key for this hostname."
+msgstr "Introduce la clave OAuth2 de este servidor."
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:17
+msgid ""
+"HTTPS only. Include a port if needed."
+msgstr "Solo HTTPS. Incluye el puerto si es necesario."
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:15
+msgid ""
+"Hostname"
+msgstr "Nombre del servidor"
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:22
+msgid ""
+"Leave blank to keep the current key. Enter a new key if you change the "
+"hostname."
+msgstr "Deja este campo en blanco para conservar la clave actual. Si cambias de servidor, introduce una clave nueva."
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:9
+msgid ""
+"Managed in the site configuration."
+msgstr "Se gestiona en la configuración del sitio."
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:20
+msgid ""
+"OAuth2 key"
+msgstr "Clave OAuth2"
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:24
+msgid ""
+"Save settings"
+msgstr "Guardar configuración"
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:29
+msgid ""
+"Saved connection"
+msgstr "Conexión guardada"
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:34
+msgid ""
+"Test saved connection"
+msgstr "Probar la conexión guardada"

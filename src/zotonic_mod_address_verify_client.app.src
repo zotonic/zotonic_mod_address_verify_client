@@ -1,0 +1,9 @@
+{application, zotonic_mod_address_verify_client, [
+    {description, "US address verification client"},
+    {vsn, "0.1.0"},
+    {registered, []},
+    {applications, [kernel, stdlib, inets, ssl, zotonic_core]},
+    {env, []},
+    {modules, []},
+    {licenses, ["Apache-2.0"]}
+]}.

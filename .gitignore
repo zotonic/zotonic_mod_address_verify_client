@@ -1,0 +1,4 @@
+_build/
+rebar.lock
+priv/config.d/
+*.beam

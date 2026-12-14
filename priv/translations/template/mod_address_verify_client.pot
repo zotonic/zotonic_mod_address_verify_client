@@ -1,0 +1,132 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# NB: Consider using poEdit <http://poedit.sourceforge.net>
+#
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:32
+msgid ""
+"Access denied. Check the key and user permissions."
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:2
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:6
+#: zotonic_mod_address_verify_client/src/mod_address_verify_client.erl:34
+msgid ""
+"Address verification service"
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:31
+msgid ""
+"Connected, but no dataset is active."
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:30
+msgid ""
+"Connected. An active dataset is available."
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:33
+msgid ""
+"Connection failed. Check the hostname, certificate and server."
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/src/mod_address_verify_client.erl:47
+msgid ""
+"Could not save this connection."
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:8
+msgid ""
+"Create a user for this website on the address verification server. Copy "
+"its hostname and OAuth2 key here."
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:13
+msgid ""
+"Enable US address checks"
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/src/mod_address_verify_client.erl:44
+msgid ""
+"Enter a hostname without a protocol or path."
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/src/mod_address_verify_client.erl:46
+msgid ""
+"Enter the OAuth2 key for this hostname."
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:17
+msgid ""
+"HTTPS only. Include a port if needed."
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:15
+msgid ""
+"Hostname"
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:22
+msgid ""
+"Leave blank to keep the current key. Enter a new key if you change the "
+"hostname."
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:9
+msgid ""
+"Managed in the site configuration."
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:20
+msgid ""
+"OAuth2 key"
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:24
+msgid ""
+"Save settings"
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:29
+msgid ""
+"Saved connection"
+msgstr ""
+""
+
+#: zotonic_mod_address_verify_client/priv/templates/admin_address_verify_client.tpl:34
+msgid ""
+"Test saved connection"
+msgstr ""
+""
